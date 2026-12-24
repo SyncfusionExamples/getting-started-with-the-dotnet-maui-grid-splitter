@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GridSplitter.MainPage"
+             xmlns:gridSplitter="clr-namespace:Syncfusion.Maui.GridSplitter;assembly=Syncfusion.Maui.GridSplitter">
+
+    <gridSplitter:SfGridSplitter>
+        <gridSplitter:SplitterPane>
+            <VerticalStackLayout Padding="16">
+                <Label Text="PARIS"
+                       FontSize="20"
+                       FontAttributes="Bold"/>
+                <Label Text="Paris, the city of lights and love."/>
+            </VerticalStackLayout>
+        </gridSplitter:SplitterPane>
+
+        <gridSplitter:SplitterPane>
+            <VerticalStackLayout Padding="16">
+                <Label Text="CAMEMBERT"
+                   FontSize="20"
+                   FontAttributes="Bold" />
+                <Label Text="A famous French cheese from Normandy." />
+            </VerticalStackLayout>
+        </gridSplitter:SplitterPane>
+
+        <gridSplitter:SplitterPane>
+            <VerticalStackLayout Padding="16">
+                <Label Text="GRENOBLE"
+                   FontSize="20"
+                   FontAttributes="Bold" />
+                <Label Text="Capital city of the French Alps." />
+            </VerticalStackLayout>
+        </gridSplitter:SplitterPane>
+    </gridSplitter:SfGridSplitter>
+    
+
+</ContentPage>
